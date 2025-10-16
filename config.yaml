@@ -1,0 +1,20 @@
+# config.yaml - Easy configuration for non-coders
+data_settings:
+  input_file: "patient_data.csv"  # Put your CSV file here
+  output_file: "optimized_patient_data.csv"
+  
+validation_rules:
+  age_range: [0, 120]
+  heart_rate_range: [30, 200]
+  temperature_range: [35.0, 42.0]
+  blood_sugar_range: [50, 500]
+  
+analysis_settings:
+  enable_anomaly_detection: true
+  generate_visualizations: true
+  create_reports: true
+  
+output_settings:
+  save_cleaned_data: true
+  generate_summary_report: true
+  create_visualizations: true
